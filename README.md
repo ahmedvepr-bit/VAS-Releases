@@ -24,9 +24,19 @@ The models run locally. VAS goes online to search the web, download models, fetc
 ## Requirements
 
 - Windows 10 or 11, 64-bit
-- NVIDIA graphics card. Developed and tested on an RTX 5060 Ti with 16 GB; the setup proposes smaller models for smaller cards, which has not been tested on real ones
+- A graphics card: see the table below. An NVIDIA card with 8 GB or more runs everything
 - 32 GB of memory recommended
 - Needed parts: 16.5 GB download, 21 GB on disk. Every AI model: 63 GB download, 70 GB on disk. Keep 10 GB more free
+
+| Graphics card | Chat, scripts, code | Making and editing videos | Songs | Pictures and AI video |
+|---|---|---|---|---|
+| NVIDIA with 16 GB | Yes | Yes | Yes | Yes |
+| NVIDIA with 12 GB | Yes | Yes | Yes, slower | Yes, may be slower |
+| NVIDIA with 8 to 11 GB | Yes, smaller model | Yes | Yes, slower | Yes, slower |
+| NVIDIA with 6 GB | Yes, smaller model | Yes | Yes, slower | No |
+| AMD, Intel, older NVIDIA, no card | Yes, slower | Yes, slower | No | No |
+
+"NVIDIA" means GTX 16, RTX 20 or newer. Only an RTX 5060 Ti with 16 GB was tested as a real card; the other rows were measured on it with less memory or with the card hidden.
 
 ## Install
 

@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.0.1 — 2026-12-25
+
+VAS on other graphics cards.
+
+### Fixed
+- Without an NVIDIA card no video could be exported. The processor now encodes it, in New Video, Pro Edit, Copy Style and Studio.
+- AI pictures, songs and AI video ran out of memory on cards below 16 GB. With little free graphics memory they now work in parts: pictures and AI video from 8 GB, songs from 6 GB. This also helps when a game or another program uses the card.
+- Pictures and songs were chosen for download on cards that could not run them. A part this card cannot run can no longer be chosen, in the Setup Wizard, Models, Studio, Music and Settings, and the reason is shown.
+- On a slow PC a tall order card in the chat could open at its end instead of its beginning.
+- When the online voices' service was down during the setup, the offline voices were not installed either.
+- The message for PCs without an NVIDIA card says what works and what does not.
+
+### Added
+- The installer's download page and the README say what each graphics card can do.
+- `app\dev\test_cards.py`: six kinds of graphics card, and video export without one.
+
 ## 1.0.0 — 2026-12-25
 
 The first public release. It contains everything up to 0.13.0; what changed since 0.12.0 is listed under 0.13.0.

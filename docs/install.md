@@ -4,7 +4,7 @@
 
 ## English
 
-**You need** Windows 10 or 11 (64-bit), an NVIDIA graphics card, and 31 GB of free space for the needed parts. With every optional part, plan for 80 GB.
+**You need** Windows 10 or 11 (64-bit), a graphics card (NVIDIA with 8 GB or more for everything; other cards run chat, scripts and video making, see the table in the README), and 31 GB of free space for the needed parts. With every optional part, plan for 80 GB.
 
 1. **Download** `VAS_Setup.exe` from the Releases page.
 2. **Check the file** (recommended). Open PowerShell in the download folder, run the line below, and compare the result with the SHA-256 in the release notes.
@@ -31,7 +31,7 @@
 
 <div dir="rtl">
 
-**تحتاج إلى** ويندوز 10 أو 11 (‏64 بت)، وكرت شاشة NVIDIA، و31 جيجابايت من المساحة الخالية للأجزاء الضرورية. مع كل الأجزاء الاختيارية احسب 80 جيجابايت.
+**تحتاج إلى** ويندوز 10 أو 11 (‏64 بت)، وكرت شاشة (NVIDIA بذاكرة 8 جيجابايت أو أكثر لكل شيء، والكروت الأخرى تشغّل المحادثة والسكربتات وإنشاء الفيديو، انظر الجدول في README)، و31 جيجابايت من المساحة الخالية للأجزاء الضرورية. مع كل الأجزاء الاختيارية احسب 80 جيجابايت.
 
 1. **نزّل** ملف `VAS_Setup.exe` من صفحة Releases.
 2. **تحقق من الملف** (يُفضّل). افتح PowerShell في مجلد التنزيل، وشغّل السطر التالي، وقارن النتيجة بقيمة SHA-256 المكتوبة في ملاحظات الإصدار.
