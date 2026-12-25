@@ -1,0 +1,39 @@
+﻿V AI Studio (VAS) - Licence
+
+Copyright (c) 2026 Ahmed Abd Elaziz (Valentino). All rights reserved.
+
+1. What you may do. You may install and use VAS free of charge. What you make with VAS (videos, pictures, songs, texts and other files) is yours, as far as the licences of the models and media you use allow it.
+
+2. What you may not do without written permission from the copyright holder:
+   a) change VAS or make other programs from it;
+   b) decompile, disassemble or otherwise reverse engineer VAS;
+   c) sell, rent or sublicense VAS;
+   d) publish or distribute VAS, whole or in part, under another name or as your own work. You may share a link to the official download page.
+   These limits apply only as far as the law of your country allows them.
+
+3. Parts made by others. VAS contains and downloads parts of other authors. They keep their own licences, listed in THIRD_PARTY_LICENSES.md, and nothing in this licence limits the rights those licences give you. In particular, you may replace and change the parts under the GNU LGPL (among them Qt/PySide6 and edge-tts, in the "runtime" folder), and reverse engineer VAS as far as needed to debug such changes. The texts of the LGPL and GPL are in the "licenses" folder.
+
+4. No warranty. VAS is provided "as is", without any warranty. As far as the law allows, the copyright holder is not liable for damage that comes from using VAS. You are responsible for what you make and publish with it.
+
+5. End. The right to use VAS ends if you break this licence. Then delete your copies of VAS.
+
+----------------------------------------------------------------------
+
+V AI Studio (VAS) - الترخيص
+
+حقوق النشر (c) 2026 Ahmed Abd Elaziz (Valentino). جميع الحقوق محفوظة.
+
+1. ما يحق لك. يحق لك تثبيت VAS واستخدامه مجانًا. كل ما تصنعه به (الفيديوهات والصور والأغاني والنصوص وغيرها) ملك لك، بقدر ما تسمح به تراخيص النماذج والمواد التي تستخدمها.
+
+2. ما لا يحق لك دون إذن مكتوب من صاحب الحقوق:
+   أ) تعديل VAS أو صنع برامج أخرى منه؛
+   ب) فك البرنامج أو استخراج كوده أو هندسته عكسيًا؛
+   ج) بيع VAS أو تأجيره أو منح تراخيص له للآخرين؛
+   د) نشر VAS أو توزيعه، كله أو جزء منه، باسم آخر أو على أنه من عملك. ويمكنك مشاركة رابط صفحة التنزيل الرسمية.
+   تسري هذه القيود بقدر ما يسمح به قانون بلدك.
+
+3. أجزاء من صنع آخرين. يحتوي VAS على أجزاء من مؤلفين آخرين وينزّل بعضها. تبقى لها تراخيصها المذكورة في THIRD_PARTY_LICENSES.md، ولا يحدّ هذا الترخيص من الحقوق التي تمنحها لك. وبالأخص يحق لك استبدال الأجزاء المرخصة برخصة GNU LGPL وتعديلها (ومنها Qt/PySide6 وedge-tts في مجلد runtime)، وهندسة VAS عكسيًا بالقدر اللازم لتصحيح أخطاء هذه التعديلات. نصوص LGPL وGPL في مجلد licenses.
+
+4. دون ضمان. يُقدَّم VAS «كما هو» دون أي ضمان. وبقدر ما يسمح به القانون، لا يتحمل صاحب الحقوق مسؤولية أي ضرر ينتج عن استخدامه. أنت المسؤول عما تصنعه وتنشره به.
+
+5. الانتهاء. ينتهي حقك في استخدام VAS إذا خالفت هذا الترخيص، وعليك عندئذ حذف نسخك منه.
